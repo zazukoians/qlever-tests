@@ -1,5 +1,16 @@
 # qlever
 
+## 0.11.0
+
+### Minor Changes
+
+- 648c66a: Bump QLever CLI to 0.7.0
+- 24cd125: Bump server base image digest to `sha256:13a5c3fec0d96cf5cc3ea27bdf7259e691b19942f177ca378347d526897f7c4a`
+
+### Patch Changes
+
+- 8d5cee8: Bump pipx to 1.19.4
+
 ## 0.10.4
 
 ### Patch Changes
