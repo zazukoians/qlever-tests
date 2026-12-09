@@ -12,7 +12,7 @@ FROM ghcr.io/ludovicm67/stop-on-call:v0.1.0 AS soc
 FROM index.docker.io/adfreiburg/qlever:latest@sha256:13a5c3fec0d96cf5cc3ea27bdf7259e691b19942f177ca378347d526897f7c4a AS qlever
 
 # Final image
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 ARG QLEVER_VERSION
 ARG PIPX_VERSION
 
