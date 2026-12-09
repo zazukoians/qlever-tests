@@ -1,4 +1,4 @@
-FROM docker.io/denoland/deno:2.7.12
+FROM docker.io/denoland/deno:2.9.9
 
 EXPOSE 7003
 WORKDIR /app

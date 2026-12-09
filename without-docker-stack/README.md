@@ -22,10 +22,8 @@ Then, you can run the following commands:
 
 ```sh
 qlever get-data # Download the data according to `data.GET_DATA_CMD` in the `Qleverfile`
-qlever index # Index the data
+qlever index --overwrite-existing # Index the data (the `--overwrite-existing` flag ensures existing indexes are replaced)
 qlever start # Start the QLever server
-
-qlever example-queries
 qlever ui
 ```
 
