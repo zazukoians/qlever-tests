@@ -9,7 +9,7 @@ ARG SOPHIA_CLI_VERSION="v0.1.0-alpha3"
 
 # Dependency images
 FROM ghcr.io/ludovicm67/stop-on-call:v0.1.0 AS soc
-FROM index.docker.io/adfreiburg/qlever:latest@sha256:13a5c3fec0d96cf5cc3ea27bdf7259e691b19942f177ca378347d526897f7c4a AS qlever
+FROM index.docker.io/adfreiburg/qlever:latest@sha256:1bc26e14c661f9ee31aaa4b7f426b861821e9b2e1d2b24cd6ffca22e6581706b AS qlever
 
 # Final image
 FROM ubuntu:24.04
