@@ -1,5 +1,12 @@
 # qlever
 
+## 0.11.1
+
+### Patch Changes
+
+- 7c8a132: Bump pipx to 1.22.0
+- 089d590: Use `sha256:857f19614768762f1477b8f0d002670f11ae700d16744aebd721d35ffb07f555` sha as base layer
+
 ## 0.11.0
 
 ### Minor Changes
